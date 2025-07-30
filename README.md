@@ -1,0 +1,1 @@
+# Yozgat_Bozok_University_Covid_Dataset
